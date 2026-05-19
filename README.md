@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0020-valid-parentheses/) | Easy |
+| [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 | [0091-decode-ways](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0091-decode-ways/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0009-palindrome-number/) | Easy |
+| [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -35,4 +37,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 <!---LeetCode Topics End-->

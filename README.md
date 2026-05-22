@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0009-palindrome-number/) | Easy |
 | [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
@@ -51,4 +52,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->

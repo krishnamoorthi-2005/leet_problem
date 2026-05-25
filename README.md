@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0020-valid-parentheses/) | Easy |
 | [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 | [0091-decode-ways](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0091-decode-ways/) | Medium |
@@ -23,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0001-two-sum/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,4 +62,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0002-add-two-numbers/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 <!---LeetCode Topics End-->

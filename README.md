@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0020-valid-parentheses/) | Easy |
 | [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 | [0091-decode-ways](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0091-decode-ways/) | Medium |
+| [0125-valid-palindrome](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0344-reverse-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Stack
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0344-reverse-string/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |

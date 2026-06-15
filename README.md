@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0009-palindrome-number/) | Easy |
 | [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
+| [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,8 +67,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0002-add-two-numbers/) | Medium |
+| [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->

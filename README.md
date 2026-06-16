@@ -37,17 +37,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0509-fibonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
 | [0091-decode-ways](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0091-decode-ways/) | Medium |
 | [0509-fibonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0509-fibonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0509-fibonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |

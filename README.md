@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1518-water-bottles](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1518-water-bottles/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -55,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
+| [1518-water-bottles](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1518-water-bottles/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |

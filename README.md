@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0509-fibonacci-number/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1518-water-bottles](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1518-water-bottles/) | Easy |
 ## Dynamic Programming

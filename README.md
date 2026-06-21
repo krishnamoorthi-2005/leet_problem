@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0043-multiply-strings](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0043-multiply-strings/) | Medium |
 | [0070-climbing-stairs](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0509-fibonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0509-fibonacci-number/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0231-power-of-two/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0371-sum-of-two-integers/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,4 +94,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0176-second-highest-salary](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0176-second-highest-salary/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 <!---LeetCode Topics End-->

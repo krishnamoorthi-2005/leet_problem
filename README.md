@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0027-remove-element/) | Easy |
 | [0268-missing-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0268-missing-number/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Hash Table
@@ -73,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0344-reverse-string/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -105,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0268-missing-number/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |

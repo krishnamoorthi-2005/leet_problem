@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0268-missing-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0268-missing-number/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
@@ -111,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0268-missing-number/) | Easy |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Heap (Priority Queue)

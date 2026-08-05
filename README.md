@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0219-contains-duplicate-ii](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0268-missing-number/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0001-two-sum/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0219-contains-duplicate-ii](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -85,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/krishnamoorthi-2005/leet_problem/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
